@@ -1,2 +1,4 @@
 # Keeps the asset build script out of the language stats, so the repo shows no "Python" label.
 tools/** linguist-vendored
+# The README is built from these, so they are what the repo's language label should show.
+assets/*.svg linguist-detectable
