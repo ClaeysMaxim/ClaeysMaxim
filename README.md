@@ -1,10 +1,8 @@
+<a href="https://maximclaeys.vercel.app">
+  <img src="assets/header.svg" width="100%" alt="Maxim Claeys. Full-stack developer, based near Ghent, Belgium. Open to new opportunities.">
+</a>
+
 <div align="center">
-
-# Maxim Claeys
-
-**Full-stack developer, based near Ghent, Belgium**
-
-<sub>OPEN TO NEW OPPORTUNITIES</sub>
 
 [Portfolio](https://maximclaeys.vercel.app) · [LinkedIn](https://www.linkedin.com/in/maxim-claeys-871404237) · [Email](mailto:maximclaeys1409@gmail.com)
 
